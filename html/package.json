@@ -1,0 +1,1 @@
+{"private":true,"scripts":{"repro":"node repro.cjs"},"dependencies":{"webpack":"5.114.0"}}
